@@ -120,3 +120,5 @@ SURYA: I thought I already answered that...try and find this quote somewhere els
 Publishing the website sounds good. I have no idea what to do though.
 
 JAI: I AM BACK!!!!!!!! my Claude ran out so i couldn't code for a while. Also, how was the PSAT? I might not put as much time on this project as you do mostly because I am also juggling two other websites but I'll try.
+
+SURYA: I haven't taken the PSAT. I took the SSAT. It was ok. Just 3 hours of sitting in front of a computer answering questions. I've been using this website a lot for my vocab practice, and I find it really helpful!
